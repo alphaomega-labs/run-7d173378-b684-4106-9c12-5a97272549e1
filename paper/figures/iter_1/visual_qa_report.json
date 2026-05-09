@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "qa_policy": "strict_default",
+  "upstream_visual_qa_records": [
+    {
+      "element_id": "pe-fig-main-trajectory",
+      "status": "passed",
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "figure_path": "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "preview_path": "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png"
+    },
+    {
+      "element_id": "pe-fig-alignment-heatmap",
+      "status": "passed",
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "figure_path": "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "preview_path": "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png"
+    },
+    {
+      "element_id": "pe-fig-failure-regime",
+      "status": "passed",
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "figure_path": "paper/figures/iter_1/h1_failure_regime_map.pdf",
+      "preview_path": "paper/figures/iter_1/h1_failure_regime_map.png"
+    }
+  ],
+  "inventory": {
+    "raw_candidates_count": 21,
+    "raw_figure_candidates": [
+      "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "paper/figures/iter_1/h1_failure_regime_map.pdf"
+    ],
+    "raw_table_candidates": [
+      "paper/tables/iter_1/hm_h1_main_results.csv",
+      "paper/tables/iter_1/hm_h1_ablation.csv",
+      "paper/tables/iter_1/h1_fairness_accounting.csv",
+      "paper/tables/iter_1/h1_theorem_check_matrix.csv",
+      "paper/tables/iter_1/h1_notation_table.csv",
+      "paper/data/iter_1/h1_seed_level_results.csv",
+      "paper/data/iter_1/h1_failure_grid.csv",
+      "paper/appendix/h1_failure_windows.csv"
+    ],
+    "salvaged_final_figures": [
+      "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "paper/figures/iter_1/h1_failure_regime_map.pdf"
+    ],
+    "rejected_candidates": [
+      "experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+      "experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv"
+    ],
+    "merge_split_actions": [
+      "Kept trajectory/stability evidence as one multi-panel figure for density-preserving comparison.",
+      "Kept alignment and failure-grid diagnostics as separate figures to avoid overloaded legends and mixed scales.",
+      "No additional figures created because all claim-linked evidence was already represented by non-stub artifacts."
+    ]
+  },
+  "records": [
+    {
+      "element_id": "h1_forgetting_trajectory_multi_panel",
+      "figure_path": "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "preview_path": "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png",
+      "checks": [
+        "pdf_exists_nontrivial",
+        "pdf_single_page",
+        "preview_exists_nontrivial",
+        "preview_non_blank_tonal_range",
+        "preview_resolution_ok",
+        "cross_figure_hash_unique"
+      ],
+      "status": "passed",
+      "unresolved_issues": [],
+      "notes": "Preview regenerated via pdftoppm and checked for non-blank render, resolution, and uniqueness guard.",
+      "preview_stats": {
+        "width": 2250,
+        "height": 600,
+        "gray_min": 38,
+        "gray_max": 255,
+        "gray_mean": 245.957,
+        "sha256": "8cdd07147cd9df14ae7462468c737fa77b6a8cd930dcca9f50cde7cc7016db20",
+        "bytes": 119311
+      }
+    },
+    {
+      "element_id": "h1_alignment_vs_deltaF_heatmap",
+      "figure_path": "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "preview_path": "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png",
+      "checks": [
+        "pdf_exists_nontrivial",
+        "pdf_single_page",
+        "preview_exists_nontrivial",
+        "preview_non_blank_tonal_range",
+        "preview_resolution_ok",
+        "cross_figure_hash_unique"
+      ],
+      "status": "passed",
+      "unresolved_issues": [],
+      "notes": "Preview regenerated via pdftoppm and checked for non-blank render, resolution, and uniqueness guard.",
+      "preview_stats": {
+        "width": 1050,
+        "height": 750,
+        "gray_min": 38,
+        "gray_max": 255,
+        "gray_mean": 218.322,
+        "sha256": "9b695f13cc64fd2a7b4d21e949b397ea81d935364a109c886834373b05eaa24f",
+        "bytes": 37632
+      }
+    },
+    {
+      "element_id": "h1_failure_regime_map",
+      "figure_path": "paper/figures/iter_1/h1_failure_regime_map.pdf",
+      "preview_path": "paper/figures/iter_1/h1_failure_regime_map.png",
+      "checks": [
+        "pdf_exists_nontrivial",
+        "pdf_single_page",
+        "preview_exists_nontrivial",
+        "preview_non_blank_tonal_range",
+        "preview_resolution_ok",
+        "cross_figure_hash_unique"
+      ],
+      "status": "passed",
+      "unresolved_issues": [],
+      "notes": "Preview regenerated via pdftoppm and checked for non-blank render, resolution, and uniqueness guard.",
+      "preview_stats": {
+        "width": 1200,
+        "height": 750,
+        "gray_min": 37,
+        "gray_max": 255,
+        "gray_mean": 207.935,
+        "sha256": "43a97cf91d6951625162f16bb20b809d9cc975a8c6505c8aa2a7dd79ffc19a75",
+        "bytes": 57422
+      }
+    }
+  ],
+  "generated_by": "visualization_synthesis"
+}

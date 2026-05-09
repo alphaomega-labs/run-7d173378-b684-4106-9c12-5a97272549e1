@@ -1,0 +1,268 @@
+{
+  "artifact_refs": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/figures/iter_1/h1_failure_regime_map.png",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/tables/iter_1/hm_h1_main_results.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/tables/iter_1/hm_h1_ablation.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/tables/iter_1/h1_fairness_accounting.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/tables/iter_1/h1_theorem_check_matrix.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/tables/iter_1/h1_notation_table.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/run_experiments.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/data/continual_benchmarks.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/method/dynamic_activation_h1.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/analysis/h1_metrics.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/reporting/build_h1_artifacts.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/symbolic/h1_symbolic_audit.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/utils/io_utils.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/src/utils/stats_utils.py",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/data/iter_1/h1_seed_level_results.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/data/iter_1/h1_failure_grid.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/artifact_index.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/validation_manifest.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/preflight_report.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/results_summary.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/visual_qa.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/evidence_registry.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/appendix/h1_assumption_audit.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/appendix/h1_failure_windows.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/appendix/h1_negative_results.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/README.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/configs/h1_config.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/tests/test_h1_preflight.py"
+  ],
+  "claim_evidence_links": [
+    {
+      "caveats": [],
+      "claim_id": "hm-claim-1",
+      "claim_text": "Validation evidence for hm-claim-1.",
+      "evidence_refs": [
+        "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+        "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+        "experiments/exp_h1_validation/iter_1/preflight_report.json",
+        "experiments/exp_h1_validation/iter_1/results_summary.json",
+        "experiments/exp_h1_validation/iter_1/visual_qa.json",
+        "experiments/exp_h1_validation/iter_1/evidence_registry.json",
+        "experiments/exp_h1_validation/iter_1/artifact_index.json",
+        "experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+        "experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+        "experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+        "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+        "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+        "paper/figures/iter_1/h1_failure_regime_map.pdf",
+        "paper/tables/iter_1/hm_h1_main_results.csv",
+        "paper/tables/iter_1/hm_h1_ablation.csv",
+        "paper/tables/iter_1/h1_fairness_accounting.csv",
+        "paper/tables/iter_1/h1_theorem_check_matrix.csv",
+        "paper/tables/iter_1/h1_notation_table.csv",
+        "paper/data/iter_1/h1_seed_level_results.csv",
+        "paper/data/iter_1/h1_failure_grid.csv",
+        "paper/appendix/h1_assumption_audit.md",
+        "paper/appendix/h1_negative_results.md",
+        "paper/appendix/h1_failure_windows.csv"
+      ],
+      "support_status": "mixed"
+    },
+    {
+      "caveats": [],
+      "claim_id": "dmm-claim-1",
+      "claim_text": "Validation evidence for dmm-claim-1.",
+      "evidence_refs": [
+        "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+        "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+        "experiments/exp_h1_validation/iter_1/preflight_report.json",
+        "experiments/exp_h1_validation/iter_1/results_summary.json",
+        "experiments/exp_h1_validation/iter_1/visual_qa.json",
+        "experiments/exp_h1_validation/iter_1/evidence_registry.json",
+        "experiments/exp_h1_validation/iter_1/artifact_index.json",
+        "experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+        "experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+        "experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+        "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+        "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+        "paper/figures/iter_1/h1_failure_regime_map.pdf",
+        "paper/tables/iter_1/hm_h1_main_results.csv",
+        "paper/tables/iter_1/hm_h1_ablation.csv",
+        "paper/tables/iter_1/h1_fairness_accounting.csv",
+        "paper/tables/iter_1/h1_theorem_check_matrix.csv",
+        "paper/tables/iter_1/h1_notation_table.csv",
+        "paper/data/iter_1/h1_seed_level_results.csv",
+        "paper/data/iter_1/h1_failure_grid.csv",
+        "paper/appendix/h1_assumption_audit.md",
+        "paper/appendix/h1_negative_results.md",
+        "paper/appendix/h1_failure_windows.csv"
+      ],
+      "support_status": "mixed"
+    }
+  ],
+  "computation_specs": [
+    {
+      "assumptions": [],
+      "claim_id": "hm-claim-1",
+      "executable_checks": [
+        "experiments/.venv/bin/python experiments/run_experiments.py --stage smoke",
+        "experiments/.venv/bin/python experiments/run_experiments.py --stage full",
+        "experiments/.venv/bin/python -m py_compile experiments/run_experiments.py experiments/src/data/continual_benchmarks.py experiments/src/method/dynamic_activation_h1.py experiments/src/analysis/h1_metrics.py experiments/src/reporting/build_h1_artifacts.py experiments/src/symbolic/h1_symbolic_audit.py experiments/tests/test_h1_preflight.py",
+        "experiments/.venv/bin/python -m pytest experiments/tests/test_h1_preflight.py -q"
+      ],
+      "formula_or_model": null,
+      "id": "computed-hm-claim-1",
+      "input_variables": [
+        "Final Avg Accuracy",
+        "Forgetting F",
+        "BWT",
+        "ECE",
+        "Minority Recall",
+        "Delta F (vs static GELU)",
+        "Delta A (vs static GELU)",
+        "Alignment Inner Product",
+        "State-Bound Violation Rate"
+      ],
+      "output_artifacts": [
+        "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+        "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+        "experiments/exp_h1_validation/iter_1/preflight_report.json",
+        "experiments/exp_h1_validation/iter_1/results_summary.json",
+        "experiments/exp_h1_validation/iter_1/visual_qa.json",
+        "experiments/exp_h1_validation/iter_1/evidence_registry.json",
+        "experiments/exp_h1_validation/iter_1/artifact_index.json",
+        "experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+        "experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+        "experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+        "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+        "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+        "paper/figures/iter_1/h1_failure_regime_map.pdf",
+        "paper/tables/iter_1/hm_h1_main_results.csv",
+        "paper/tables/iter_1/hm_h1_ablation.csv",
+        "paper/tables/iter_1/h1_fairness_accounting.csv",
+        "paper/tables/iter_1/h1_theorem_check_matrix.csv",
+        "paper/tables/iter_1/h1_notation_table.csv",
+        "paper/data/iter_1/h1_seed_level_results.csv",
+        "paper/data/iter_1/h1_failure_grid.csv",
+        "paper/appendix/h1_assumption_audit.md",
+        "paper/appendix/h1_negative_results.md",
+        "paper/appendix/h1_failure_windows.csv"
+      ],
+      "procedure": "Execute the recorded validation commands under the listed configuration.",
+      "required_refs": [
+        "experiments/configs/h1_config.json",
+        "paper/data/iter_1/h1_seed_level_results.csv",
+        "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+        "experiments/exp_h1_validation/iter_1/results_summary.json",
+        "experiments/exp_h1_validation/iter_1/experiment_manifest.json"
+      ],
+      "target_quantity": "Final Avg Accuracy, Forgetting F, BWT",
+      "units": null
+    },
+    {
+      "assumptions": [],
+      "claim_id": "dmm-claim-1",
+      "executable_checks": [
+        "experiments/.venv/bin/python experiments/run_experiments.py --stage smoke",
+        "experiments/.venv/bin/python experiments/run_experiments.py --stage full",
+        "experiments/.venv/bin/python -m py_compile experiments/run_experiments.py experiments/src/data/continual_benchmarks.py experiments/src/method/dynamic_activation_h1.py experiments/src/analysis/h1_metrics.py experiments/src/reporting/build_h1_artifacts.py experiments/src/symbolic/h1_symbolic_audit.py experiments/tests/test_h1_preflight.py",
+        "experiments/.venv/bin/python -m pytest experiments/tests/test_h1_preflight.py -q"
+      ],
+      "formula_or_model": null,
+      "id": "computed-dmm-claim-1",
+      "input_variables": [
+        "Final Avg Accuracy",
+        "Forgetting F",
+        "BWT",
+        "ECE",
+        "Minority Recall",
+        "Delta F (vs static GELU)",
+        "Delta A (vs static GELU)",
+        "Alignment Inner Product",
+        "State-Bound Violation Rate"
+      ],
+      "output_artifacts": [
+        "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+        "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+        "experiments/exp_h1_validation/iter_1/preflight_report.json",
+        "experiments/exp_h1_validation/iter_1/results_summary.json",
+        "experiments/exp_h1_validation/iter_1/visual_qa.json",
+        "experiments/exp_h1_validation/iter_1/evidence_registry.json",
+        "experiments/exp_h1_validation/iter_1/artifact_index.json",
+        "experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+        "experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+        "experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+        "experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+        "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+        "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+        "paper/figures/iter_1/h1_failure_regime_map.pdf",
+        "paper/tables/iter_1/hm_h1_main_results.csv",
+        "paper/tables/iter_1/hm_h1_ablation.csv",
+        "paper/tables/iter_1/h1_fairness_accounting.csv",
+        "paper/tables/iter_1/h1_theorem_check_matrix.csv",
+        "paper/tables/iter_1/h1_notation_table.csv",
+        "paper/data/iter_1/h1_seed_level_results.csv",
+        "paper/data/iter_1/h1_failure_grid.csv",
+        "paper/appendix/h1_assumption_audit.md",
+        "paper/appendix/h1_negative_results.md",
+        "paper/appendix/h1_failure_windows.csv"
+      ],
+      "procedure": "Execute the recorded validation commands under the listed configuration.",
+      "required_refs": [
+        "experiments/configs/h1_config.json",
+        "paper/data/iter_1/h1_seed_level_results.csv",
+        "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+        "experiments/exp_h1_validation/iter_1/results_summary.json",
+        "experiments/exp_h1_validation/iter_1/experiment_manifest.json"
+      ],
+      "target_quantity": "Final Avg Accuracy, Forgetting F, BWT",
+      "units": null
+    }
+  ],
+  "generated_at": "2026-05-08T15:05:13.816517+00:00",
+  "phase": "validation_simulation",
+  "unresolved_gaps": [
+    {
+      "blocking": true,
+      "id": "gap-1",
+      "missing_inputs": [
+        "CORe50 remained descriptor-only in this run; no executed CORe50 substrate metrics were produced."
+      ],
+      "next_actions": [
+        "Resolve or scope this validation gap before strong claim closure."
+      ],
+      "related_claim_ids": [],
+      "summary": "CORe50 remained descriptor-only in this run; no executed CORe50 substrate metrics were produced."
+    },
+    {
+      "blocking": true,
+      "id": "gap-2",
+      "missing_inputs": [
+        "Global guarantee claims remain out of formal regime and are treated as mixed support."
+      ],
+      "next_actions": [
+        "Resolve or scope this validation gap before strong claim closure."
+      ],
+      "related_claim_ids": [],
+      "summary": "Global guarantee claims remain out of formal regime and are treated as mixed support."
+    }
+  ],
+  "validation_status": {
+    "acquisition_status": "resolved",
+    "evidence_mode": "benchmark",
+    "results_summary_path": "experiments/exp_h1_validation/iter_1/results_summary.json",
+    "variant": "benchmark_results"
+  }
+}

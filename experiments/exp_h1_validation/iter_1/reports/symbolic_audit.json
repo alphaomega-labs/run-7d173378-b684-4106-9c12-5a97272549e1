@@ -1,0 +1,127 @@
+{
+  "checks": [
+    {
+      "check_id": "H1-S1",
+      "detail": "Projection bound simplification result: c >= Abs(Min(c, Max(-c, -eta*g*grad + s)))",
+      "passed": false
+    },
+    {
+      "check_id": "H1-S2",
+      "detail": "First-order difference vanishes when interference is zero or gate equals baseline.",
+      "passed": true
+    },
+    {
+      "check_id": "H1-S3",
+      "detail": "One-step proxy deltas by boundary case: [-0.0, -0.0, -0.0012000000000000001, -0.0]",
+      "passed": true
+    },
+    {
+      "check_id": "H1-S4",
+      "detail": "Missing fairness fields: none",
+      "passed": true
+    }
+  ],
+  "counterexamples": [
+    {
+      "I": 0.6823518632481435,
+      "delta": -6.025720997448392e-05,
+      "g": 0.837674713161556,
+      "g0": 0.9542519109408281,
+      "kappa": -0.25250255144106426
+    },
+    {
+      "I": 0.17590590108503035,
+      "delta": -7.345554167403526e-06,
+      "g": 1.3684661546590415,
+      "g0": 1.4463414986189393,
+      "kappa": -0.17874048176231502
+    },
+    {
+      "I": 0.8197545615930021,
+      "delta": 0.00013238700263084197,
+      "g": 1.4229248851778302,
+      "g0": 1.1590793186606723,
+      "kappa": -0.20402831914496283
+    },
+    {
+      "I": 0.8242415960974113,
+      "delta": 9.495062221470476e-05,
+      "g": 0.9496340743625669,
+      "g0": 1.3190269365642968,
+      "kappa": 0.10395216367174465
+    },
+    {
+      "I": 0.927407258525167,
+      "delta": 1.605333424907431e-05,
+      "g": 0.9623357320244932,
+      "g0": 1.359387590034058,
+      "kappa": 0.01453202948217136
+    },
+    {
+      "I": 0.23155562481706748,
+      "delta": 1.068038966535476e-05,
+      "g": 0.9161327952685212,
+      "g0": 1.1484522779484556,
+      "kappa": 0.06617971249225596
+    },
+    {
+      "I": 0.18433798742847973,
+      "delta": 3.224883028354851e-05,
+      "g": 0.8104264417321626,
+      "g0": 1.1297932602233227,
+      "kappa": 0.18259466254660928
+    },
+    {
+      "I": 0.9186004917735433,
+      "delta": 0.00016410832035242432,
+      "g": 1.237873804014825,
+      "g0": 1.4419858007833217,
+      "kappa": 0.29175220087501985
+    },
+    {
+      "I": 0.21814287324998793,
+      "delta": 1.1020639367802059e-05,
+      "g": 1.40628920151677,
+      "g0": 1.3115263554598777,
+      "kappa": -0.17770776776085775
+    },
+    {
+      "I": 0.17363163617540256,
+      "delta": 4.067034526128588e-05,
+      "g": 1.0189195793755368,
+      "g0": 0.8101321337530469,
+      "kappa": -0.37395846271472855
+    }
+  ],
+  "formal_regime": {
+    "ambient_space": "Euclidean feature space R^d, discrete-time stream t in N_{>=1}",
+    "assumptions": [
+      "Convex nonempty state set S and projected updates",
+      "Bounded gradient and Lipschitz local smoothness for one-step expansion",
+      "No task identity used by learner"
+    ],
+    "non_applicability": [
+      "Global multi-step guarantees beyond local first-order regime",
+      "Non-smooth points requiring Clarke generalized gradients"
+    ]
+  },
+  "symbolic_engine": "sympy-1.14.0",
+  "symbolic_identity_pass_rate": 0.75,
+  "theorem_check_table": [
+    {
+      "check": "Projection bound simplification result: c >= Abs(Min(c, Max(-c, -eta*g*grad + s)))",
+      "status": "fail",
+      "theorem_target": "dmm-c1"
+    },
+    {
+      "check": "First-order difference vanishes when interference is zero or gate equals baseline.; One-step proxy deltas by boundary case: [-0.0, -0.0, -0.0012000000000000001, -0.0]",
+      "status": "pass",
+      "theorem_target": "dmm-c2"
+    },
+    {
+      "check": "Missing fairness fields: none",
+      "status": "pass",
+      "theorem_target": "dmm-c3"
+    }
+  ]
+}

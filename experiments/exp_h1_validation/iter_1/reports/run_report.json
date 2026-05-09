@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-08T14:51:39.179934+00:00",
+  "lint_commands": [
+    "experiments/.venv/bin/python -m py_compile experiments/run_experiments.py experiments/src/data/continual_benchmarks.py experiments/src/method/dynamic_activation_h1.py experiments/src/analysis/h1_metrics.py experiments/src/reporting/build_h1_artifacts.py experiments/src/symbolic/h1_symbolic_audit.py experiments/tests/test_h1_preflight.py"
+  ],
+  "preflight_commands": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage smoke"
+  ],
+  "results_summary_path": "experiments/exp_h1_validation/iter_1/results_summary.json",
+  "run_commands": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage full",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage full"
+  ],
+  "status": "completed",
+  "test_commands": [
+    "experiments/.venv/bin/python -m pytest experiments/tests/test_h1_preflight.py -q"
+  ]
+}

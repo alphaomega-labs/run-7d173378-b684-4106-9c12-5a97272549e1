@@ -1,0 +1,6 @@
+Symbol,Meaning,Regime
+t,Discrete stream step index in N_{>=1},Task-agnostic continual stream
+x in R^d,Input feature vector,Euclidean feature space
+S,Convex feasible set for activation state,Projection theorem applies
+g(I_t),Interference gate value,"Monotone, bounded in [g_min, g_max]"
+Delta_F,Forgetting reduction against static comparator,Matched replay/optimizer/memory

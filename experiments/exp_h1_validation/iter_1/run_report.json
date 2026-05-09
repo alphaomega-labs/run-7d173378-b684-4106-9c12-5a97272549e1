@@ -1,0 +1,10 @@
+{
+  "artifact_count": 21,
+  "negative_results": [
+    "Dynamic full method had non-positive Delta_F in 15 seed-dataset cells out of 15."
+  ],
+  "primary_claim_supported": false,
+  "rows": 135,
+  "stage": "full",
+  "status": "completed"
+}

@@ -1,0 +1,76 @@
+{
+  "acquisition_budget_used_sec": 10,
+  "acquisition_status": "resolved",
+  "code_paths": [
+    "experiments/run_experiments.py",
+    "experiments/src/data/continual_benchmarks.py",
+    "experiments/src/method/dynamic_activation_h1.py",
+    "experiments/src/analysis/h1_metrics.py",
+    "experiments/src/reporting/build_h1_artifacts.py",
+    "experiments/src/symbolic/h1_symbolic_audit.py",
+    "experiments/src/utils/io_utils.py",
+    "experiments/src/utils/stats_utils.py"
+  ],
+  "config_paths": [
+    "experiments/configs/h1_config.json"
+  ],
+  "dataset_resolution_log_path": "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+  "entrypoint_path": "experiments/run_experiments.py",
+  "excluded_roots": [
+    ".codex",
+    ".git",
+    ".mypy_cache",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "node_modules"
+  ],
+  "experiment_manifest_path": "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+  "lint_commands": [
+    "experiments/.venv/bin/python -m py_compile experiments/run_experiments.py experiments/src/data/continual_benchmarks.py experiments/src/method/dynamic_activation_h1.py experiments/src/analysis/h1_metrics.py experiments/src/reporting/build_h1_artifacts.py experiments/src/symbolic/h1_symbolic_audit.py experiments/tests/test_h1_preflight.py"
+  ],
+  "output_dir": null,
+  "package_root": "experiments/src",
+  "preflight_commands": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage smoke"
+  ],
+  "preflight_report_path": "experiments/exp_h1_validation/iter_1/preflight_report.json",
+  "readme_path": "experiments/README.md",
+  "report_paths": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/preflight_report.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/exp_h1_validation/iter_1/results_summary.json",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/appendix/h1_assumption_audit.md",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/appendix/h1_failure_windows.csv",
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/paper/appendix/h1_negative_results.md",
+    "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+    "experiments/exp_h1_validation/iter_1/evidence_registry.json",
+    "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+    "experiments/exp_h1_validation/iter_1/preflight_report.json",
+    "experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+    "experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+    "experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+    "experiments/exp_h1_validation/iter_1/results_summary.json",
+    "experiments/exp_h1_validation/iter_1/validation_manifest.json",
+    "experiments/exp_h1_validation/iter_1/visual_qa.json",
+    "paper/appendix/h1_assumption_audit.md",
+    "paper/appendix/h1_failure_windows.csv",
+    "paper/appendix/h1_negative_results.md",
+    "paper/tables/iter_1/h1_theorem_check_matrix.csv"
+  ],
+  "results_summary_path": "experiments/exp_h1_validation/iter_1/results_summary.json",
+  "run_commands": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage full"
+  ],
+  "support_artifact_paths": [],
+  "test_commands": [
+    "experiments/.venv/bin/python -m pytest experiments/tests/test_h1_preflight.py -q"
+  ],
+  "test_paths": [
+    "experiments/tests/test_h1_preflight.py"
+  ]
+}

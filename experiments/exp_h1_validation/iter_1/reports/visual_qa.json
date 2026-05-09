@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-05-08T14:51:39.179947+00:00",
+  "visual_qa_records": [
+    {
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "element_id": "pe-fig-main-trajectory",
+      "figure_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "notes": "Rendered and previewed successfully.",
+      "preview_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png",
+      "status": "passed",
+      "unresolved_issues": []
+    },
+    {
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "element_id": "pe-fig-alignment-heatmap",
+      "figure_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "notes": "Rendered and previewed successfully.",
+      "preview_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png",
+      "status": "passed",
+      "unresolved_issues": []
+    },
+    {
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "element_id": "pe-fig-failure-regime",
+      "figure_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf",
+      "notes": "Rendered and previewed successfully.",
+      "preview_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.png",
+      "status": "passed",
+      "unresolved_issues": []
+    }
+  ]
+}

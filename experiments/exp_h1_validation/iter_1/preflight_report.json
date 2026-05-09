@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "check": "imports_ok",
+      "passed": true
+    },
+    {
+      "check": "config_parsed",
+      "passed": true
+    },
+    {
+      "check": "output_dir_writable",
+      "passed": true
+    },
+    {
+      "check": "dataset_count",
+      "passed": true,
+      "value": 3
+    },
+    {
+      "check": "one_step_train",
+      "passed": true
+    },
+    {
+      "check": "fairness_fields_in_manifest",
+      "passed": true
+    },
+    {
+      "check": "stub_artifacts_written",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "stage": "smoke",
+  "stub_artifacts": [
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf"
+  ],
+  "timestamp_utc": "2026-05-08T15:19:27Z"
+}

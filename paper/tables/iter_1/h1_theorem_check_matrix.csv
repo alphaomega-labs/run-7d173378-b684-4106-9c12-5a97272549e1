@@ -1,0 +1,4 @@
+theorem_target,status,check
+dmm-c1,fail,"Projection bound simplification result: c >= Abs(Min(c, Max(-c, -eta*g*grad + s)))"
+dmm-c2,pass,"First-order difference vanishes when interference is zero or gate equals baseline.; One-step proxy deltas by boundary case: [-0.0, -0.0, -0.0012000000000000001, -0.0]"
+dmm-c3,pass,Missing fairness fields: none

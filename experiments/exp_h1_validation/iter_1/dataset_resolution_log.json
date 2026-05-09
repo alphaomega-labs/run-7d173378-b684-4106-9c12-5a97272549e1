@@ -1,0 +1,12 @@
+{
+  "acquisition_budget_used_sec": 10,
+  "acquisition_status": "resolved",
+  "attempt_count": 0,
+  "claim_blockers": [],
+  "fallback_notes": [],
+  "generated_at": "2026-05-08T15:19:29.448789+00:00",
+  "markers": [],
+  "prerequisites": [],
+  "support_artifact_paths": [],
+  "variant": "benchmark_results"
+}

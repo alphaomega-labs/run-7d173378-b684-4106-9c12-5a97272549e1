@@ -1,0 +1,13 @@
+Dataset,Mechanism Condition,Delta F (vs static GELU),Delta A (vs static GELU),Alignment Inner Product,State-Bound Violation Rate
+core50_nicv2_391_fallback_digits,dynamic_full,0.0,0.0,0.0006161798282846576,0.0
+core50_nicv2_391_fallback_digits,dynamic_full_er,-0.3841990739107132,-0.00719374418258667,0.0,0.0
+core50_nicv2_391_fallback_digits,dynamic_no_gate,0.0,0.0,0.0006161798282846576,0.0
+core50_nicv2_391_fallback_digits,dynamic_no_projection,0.0,0.0,0.0006161798282846576,9.646558153790524e-06
+split_cifar100_20x5,dynamic_full,0.0,0.0,0.22937965760628382,0.0
+split_cifar100_20x5,dynamic_full_er,-0.03999999761581421,0.0033333331346511843,0.0,0.0
+split_cifar100_20x5,dynamic_no_gate,0.0,0.0,0.22937965760628382,0.0
+split_cifar100_20x5,dynamic_no_projection,0.0,0.0,0.22937965760628382,6.494487819000403e-05
+split_tinyimagenet_20x10,dynamic_full,0.0,0.0,0.17574737038877275,0.0
+split_tinyimagenet_20x10,dynamic_full_er,-0.10166666842997074,0.01249999962747097,0.0,0.0
+split_tinyimagenet_20x10,dynamic_no_gate,0.0,0.0,0.17574737038877275,0.0
+split_tinyimagenet_20x10,dynamic_no_projection,0.0,0.0,0.17574737038877275,1.6908543085477652e-05

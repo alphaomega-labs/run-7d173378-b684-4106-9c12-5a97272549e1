@@ -1,0 +1,140 @@
+{
+  "abstract": "We propose the problem of designing a dynamic, continuously-adaptive activation function that embeds continual-learning inductive biases directly into neuron nonlinearity. The target activation should trade off plasticity versus stability so networks can incrementally integrate concepts from multiple domains without catastrophic forgetting, while remaining scalable (avoiding saturation/dead neurons) and self-stabilizing (preserving bounded mean/variance across layers). Crucially, this mechanism must not rely on predefined task counts, explicit task identities, or brittle masking hacks; instead it should fold related concepts into shared representations and enable layer-wise progressive knowledge integration and reuse so that higher-level abstractions and deductive reasoning can emerge.",
+  "ai_review": {
+    "confidence": "Medium",
+    "improvements": "- Run one targeted CORe50-inclusive benchmark pass with the same seeds/comparator fairness predicates, and report claim status transition rules before execution.\n- Add a mechanism-sensitive sweep focused on alignment-window diagnostics (not just global averages) and tie each sweep axis to explicit acceptance/refutation criteria.\n- Perform a formal patch cycle on the failed projection simplification: restate assumptions, re-run symbolic checks, and update theorem text and appendix matrix in lockstep.",
+    "is_ai_generated": true,
+    "label": "omegaXiv AI Reviewer",
+    "questions": "- Under what measurable alignment-window regimes (strength, persistence, and gate contrast) can interference-gated activation move from parity to reliably positive forgetting deltas without fairness violations?\n- Can replay-policy and activation-state updates be co-designed so that mechanism attribution remains clean while improving retention beyond static GELU in task-agnostic streams?\n- What minimal additional assumptions are sufficient to repair the projection-bound formal path without introducing unrealistic smoothness or regime constraints?",
+    "recommendation": "Weak Accept",
+    "scores": {
+      "code": 3,
+      "math": 3,
+      "novelty": 3,
+      "reproducibility": 3,
+      "soundness": 3,
+      "writing": 2
+    },
+    "strengths": "- Hybrid modality fit is strong for the user intent: the manuscript combines algorithm/pseudocode, formal statements with assumptions, and executed benchmark evidence rather than forcing a purely theorem-only or purely shallow empirical framing.\n- Claim-evidence traceability is high: main claims are connected to concrete tables/figures and appendix diagnostics, including explicit negative outcomes and caveats.\n- Comparator fairness and reproducibility controls are well specified (matched replay/optimizer/schedule/memory accounting) and integrated into interpretation, reducing attribution confounds.\n- Manuscript quality checks passed for conference style, vector figure usage, caption presence, in-text figure/table references, and main-body page budget before references/appendix.",
+    "summary": "Contribution-and-evidence summary: The manuscript delivers a hybrid formal-empirical audit of interference-gated dynamic activation for task-agnostic continual learning, with executed benchmark artifacts, symbolic checks, negative-result reporting, and explicit claim-scope controls; evidence supports an auditable mixed-result paper rather than a positive-performance paper. Substantive strengths: comparator fairness controls are explicit and enforced, formal assumptions and applicability limits are stated in main text, empirical reporting includes uncertainty/ablation/failure-regime evidence, and figure/table integration is publication-ready with vector graphics and in-text references. Substantive weaknesses: forgetting-improvement evidence for the core mechanism remains mixed (dynamic full is largely parity with static GELU in the executed matrix), one projection-bound symbolic simplification path fails and limits formal confidence, and CORe50 remains descriptor-only so cross-substrate generalization breadth is not yet closed. Real open questions: whether stronger interference windows or replay-policy coupling can produce robust positive Delta_F under matched fairness constraints, and whether a repaired projection-bound argument can remain valid under the empirically relevant regimes. High-leverage improvements: execute one matched CORe50-inclusive rerun (or equivalent declared replacement with strict scope language), pre-register mechanism-sensitive sweeps tied to alignment windows, and either repair or further narrow the failed symbolic path with explicit theorem-to-limit wording. Minor polish: keep dataset-substrate scope wording uniform between abstract/results/limitations and keep theorem-audit caveat language tightly synchronized across formal analysis and conclusion.",
+    "weaknesses": "- Affected claim: hm-claim-1 (forgetting improvement). Missing/contradictory evidence: executed reduced matrix shows near-parity between dynamic full and static GELU with mixed support, so robust positive forgetting improvement is not established. Owning phase: validation_simulation (evidence generation) with writing_presentation/revision (scope framing). Acceptance condition: either produce matched-fairness runs with positive Delta_F and uncertainty support on primary substrate(s), or keep the contribution framed explicitly as a negative/mixed audit outcome across title/abstract/introduction/conclusion.\n- Affected claim: dmm-claim-1 formal confidence. Missing/contradictory evidence: theorem audit includes a failed projection-bound simplification path, limiting formal closure to local conditional diagnostics. Owning phase: derive_math_methodology with revision integration. Acceptance condition: repair the failed symbolic path with corrected assumptions/derivation and successful audit rerun, or explicitly keep theorem scope non-guarantee and limitations-bounded everywhere claim-facing.\n- Affected claim: cross-substrate generalization breadth. Missing evidence: CORe50 remains descriptor-only in this iteration, with fallback dataset used for executed third-substrate coverage. Owning phase: validation_simulation with writing_presentation/revision. Acceptance condition: execute CORe50 results-visible runs under matched controls, or keep generalization language restricted to executed substrates with explicit non-equivalence statement."
+  },
+  "artifacts": [],
+  "artifacts_summary": "Exported manuscript package includes one manuscript source and compiled PDF, three validated figures, four tables, three appendix artifacts, and full experiment/reporting artifacts spanning manifest, preflight, symbolic audit, dataset provenance, and results summaries.",
+  "compute_budget": "1 APU, Apple Silicon, 128GB",
+  "constraints": [
+    "Do not rely on predefined task counts.",
+    "Do not rely on explicit task identities.",
+    "Avoid brittle masking hacks.",
+    "Maintain scalability by avoiding saturation and dead neurons.",
+    "Maintain self-stabilization with bounded activation mean and variance across layers.",
+    "Assume CPU-only accelerator availability."
+  ],
+  "contact": "Marius-Constantin Dinu",
+  "context_id": "7d173378-b684-4106-9c12-5a97272549e1",
+  "created_at": "2026-05-08 17:44:44.748144+00:00",
+  "difficulty": "Exploratory",
+  "domain": "ML",
+  "expected_artifacts": [
+    "Paper",
+    "Code"
+  ],
+  "export_warnings": [
+    "GitHub export skipped: GitHub repo creation failed: {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}"
+  ],
+  "full_description": "Design a dynamic, continuously adaptive neural activation function for continual learning that encodes plasticity-stability inductive bias directly in neuron nonlinearity. The method should support incremental concept integration across multiple domains while reducing catastrophic forgetting, preserving representational reuse across layers, and enabling progressive abstraction formation. The activation should remain trainable and scalable by mitigating saturation and dead-neuron behavior, while preserving layer-wise statistical stability through bounded mean and variance dynamics. The approach should be task-agnostic and avoid predefined task counts, explicit task identities, and masking-based routing shortcuts.",
+  "goals": [
+    "Formulate an activation mechanism that balances plasticity and stability during continual updates.",
+    "Reduce catastrophic forgetting during incremental multi-domain learning.",
+    "Enable shared representation reuse and progressive knowledge integration across layers.",
+    "Preserve stable activation statistics and avoid saturation/dead-neuron regimes.",
+    "Produce algorithmic specification and implementable code artifact for empirical study."
+  ],
+  "key_terms": [
+    "continual learning",
+    "memory systems",
+    "dynamic activation function",
+    "plasticity-stability tradeoff",
+    "catastrophic forgetting",
+    "self-stabilization",
+    "layer-wise knowledge integration",
+    "shared representations",
+    "optimization",
+    "algorithm",
+    "generalization",
+    "robustness",
+    "ablation",
+    "baseline",
+    "uncertainty",
+    "pseudocode"
+  ],
+  "original_problem": {
+    "compute_budget": "1 APU, Apple Silicon, 128GB",
+    "constraints": [
+      "Do not rely on predefined task counts.",
+      "Do not rely on explicit task identities.",
+      "Avoid brittle masking hacks.",
+      "Maintain scalability by avoiding saturation and dead neurons.",
+      "Maintain self-stabilization with bounded activation mean and variance across layers.",
+      "Assume CPU-only accelerator availability."
+    ],
+    "contact": "Marius-Constantin Dinu",
+    "difficulty": "Exploratory",
+    "domain": "ML",
+    "expected_artifacts": [
+      "Paper",
+      "Code"
+    ],
+    "full_description": "Design a dynamic, continuously adaptive neural activation function for continual learning that encodes plasticity-stability inductive bias directly in neuron nonlinearity. The method should support incremental concept integration across multiple domains while reducing catastrophic forgetting, preserving representational reuse across layers, and enabling progressive abstraction formation. The activation should remain trainable and scalable by mitigating saturation and dead-neuron behavior, while preserving layer-wise statistical stability through bounded mean and variance dynamics. The approach should be task-agnostic and avoid predefined task counts, explicit task identities, and masking-based routing shortcuts.",
+    "goals": [
+      "Formulate an activation mechanism that balances plasticity and stability during continual updates.",
+      "Reduce catastrophic forgetting during incremental multi-domain learning.",
+      "Enable shared representation reuse and progressive knowledge integration across layers.",
+      "Preserve stable activation statistics and avoid saturation/dead-neuron regimes.",
+      "Produce algorithmic specification and implementable code artifact for empirical study."
+    ],
+    "key_terms": [
+      "continual learning",
+      "memory systems",
+      "dynamic activation function",
+      "plasticity-stability tradeoff",
+      "catastrophic forgetting",
+      "self-stabilization",
+      "layer-wise knowledge integration",
+      "shared representations",
+      "optimization",
+      "algorithm",
+      "generalization",
+      "robustness",
+      "ablation",
+      "baseline",
+      "uncertainty",
+      "pseudocode"
+    ],
+    "problem_type": "Open Question",
+    "request_text": "Title: Continual Learning Activation Function\nAbstract: We propose the problem of designing a dynamic, continuously-adaptive activation function that embeds continual-learning inductive biases directly into neuron nonlinearity. The target activation should trade off plasticity versus stability so networks can incrementally integrate concepts from multiple domains without catastrophic forgetting, while remaining scalable (avoiding saturation/dead neurons) and self-stabilizing (preserving bounded mean/variance across layers). Crucially, this mechanism must not rely on predefined task counts, explicit task identities, or brittle masking hacks; instead it should fold related concepts into shared representations and enable layer-wise progressive knowledge integration and reuse so that higher-level abstractions and deductive reasoning can emerge.\nFull Description: We propose the problem of designing a dynamic, continuously-adaptive activation function that embeds continual-learning inductive biases directly into neuron nonlinearity. The target activation should trade off plasticity versus stability so networks can incrementally integrate concepts from multiple domains without catastrophic forgetting, while remaining scalable (avoiding saturation/dead neurons) and self-stabilizing (preserving bounded mean/variance across layers). Crucially, this mechanism must not rely on predefined task counts, explicit task identities, or brittle masking hacks; instead it should fold related concepts into shared representations and enable layer-wise progressive knowledge integration and reuse so that higher-level abstractions and deductive reasoning can emerge.\nProblem Type: Open Question\nDifficulty: Exploratory\nDomain: ML\nOriginator: Marius-Constantin Dinu\nCompute Budget: 1 APU, Apple Silicon, 128GB\nRequired Accelerator: CPU only available\nTarget Deadline: 2026-03-11\nTags: continual learning, memory systems\nCategories: ML\nExpected Artifacts: Paper, Code\nRelated Links: None\nDataset Links: None",
+    "tags": [
+      "continual learning",
+      "memory systems"
+    ],
+    "target_deadline": "2026-03-11"
+  },
+  "paper_pdf_url": null,
+  "paper_thumbnail_url": null,
+  "parent_run_id": "b35691bb-c743-4096-b248-bdc9228dfe08",
+  "pipeline_id": "7d173378-b684-4106-9c12-5a97272549e1",
+  "preview_run_id": "410e5b0c-72ba-4d4a-9202-8d378177e981",
+  "problem_type": "Open Question",
+  "published_run_id": "410e5b0c-72ba-4d4a-9202-8d378177e981",
+  "request_text": "Title: Continual Learning Activation Function\nAbstract: We propose the problem of designing a dynamic, continuously-adaptive activation function that embeds continual-learning inductive biases directly into neuron nonlinearity. The target activation should trade off plasticity versus stability so networks can incrementally integrate concepts from multiple domains without catastrophic forgetting, while remaining scalable (avoiding saturation/dead neurons) and self-stabilizing (preserving bounded mean/variance across layers). Crucially, this mechanism must not rely on predefined task counts, explicit task identities, or brittle masking hacks; instead it should fold related concepts into shared representations and enable layer-wise progressive knowledge integration and reuse so that higher-level abstractions and deductive reasoning can emerge.\nFull Description: We propose the problem of designing a dynamic, continuously-adaptive activation function that embeds continual-learning inductive biases directly into neuron nonlinearity. The target activation should trade off plasticity versus stability so networks can incrementally integrate concepts from multiple domains without catastrophic forgetting, while remaining scalable (avoiding saturation/dead neurons) and self-stabilizing (preserving bounded mean/variance across layers). Crucially, this mechanism must not rely on predefined task counts, explicit task identities, or brittle masking hacks; instead it should fold related concepts into shared representations and enable layer-wise progressive knowledge integration and reuse so that higher-level abstractions and deductive reasoning can emerge.\nProblem Type: Open Question\nDifficulty: Exploratory\nDomain: ML\nOriginator: Marius-Constantin Dinu\nCompute Budget: 1 APU, Apple Silicon, 128GB\nRequired Accelerator: CPU only available\nTarget Deadline: 2026-03-11\nTags: continual learning, memory systems\nCategories: ML\nExpected Artifacts: Paper, Code\nRelated Links: None\nDataset Links: None",
+  "root_run_id": "7d173378-b684-4106-9c12-5a97272549e1",
+  "run_id": "410e5b0c-72ba-4d4a-9202-8d378177e981",
+  "session_id": "7d173378-b684-4106-9c12-5a97272549e1",
+  "tags": [
+    "continual learning",
+    "memory systems"
+  ],
+  "target_deadline": "2026-03-11",
+  "title": "Continual Learning Activation Function",
+  "updated_at": "2026-05-08 18:50:44.220340+00:00"
+}

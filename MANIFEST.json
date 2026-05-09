@@ -1,0 +1,36 @@
+{
+  "artifacts": [],
+  "code": [],
+  "created_at": "2026-05-08T21:33:18.151721+00:00",
+  "paper": {
+    "bibtex": "paper/references.bib",
+    "latex": "paper/main.tex",
+    "pdf": "paper/main.pdf",
+    "thumbnail": "paper/thumbnail.png"
+  },
+  "phases": [
+    "derive_math_methodology",
+    "experiment_design",
+    "hypothesis_methodology",
+    "insights_refinement",
+    "knowledge_acquisition",
+    "knowledge_distillation",
+    "literature_review",
+    "review_feedback",
+    "revision",
+    "user_input",
+    "user_presentation",
+    "validation_simulation",
+    "visualization_synthesis",
+    "writing_presentation"
+  ],
+  "session_id": "7d173378-b684-4106-9c12-5a97272549e1",
+  "sources": "sources/sources.json",
+  "workspace": {
+    "experiments": "experiments",
+    "knowledge": "knowledge",
+    "paper_data": "paper/data",
+    "paper_figures": "paper/figures",
+    "paper_tables": "paper/tables"
+  }
+}

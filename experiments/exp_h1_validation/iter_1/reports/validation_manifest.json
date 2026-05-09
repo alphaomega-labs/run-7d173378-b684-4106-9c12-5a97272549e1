@@ -1,0 +1,50 @@
+{
+  "acquisition_status": "resolved",
+  "baselines": [
+    "dynamic_full",
+    "static_gelu",
+    "static_relu",
+    "static_mish",
+    "a_gem_static_gelu",
+    "ewc_static_gelu",
+    "dynamic_no_gate",
+    "dynamic_no_projection",
+    "dynamic_full_er"
+  ],
+  "generated_at": "2026-05-08T15:05:13.809736+00:00",
+  "lint_commands": [
+    "experiments/.venv/bin/python -m py_compile experiments/run_experiments.py experiments/src/data/continual_benchmarks.py experiments/src/method/dynamic_activation_h1.py experiments/src/analysis/h1_metrics.py experiments/src/reporting/build_h1_artifacts.py experiments/src/symbolic/h1_symbolic_audit.py experiments/tests/test_h1_preflight.py"
+  ],
+  "metrics": [
+    "Final Avg Accuracy",
+    "Forgetting F",
+    "BWT",
+    "ECE",
+    "Minority Recall",
+    "Delta F (vs static GELU)",
+    "Delta A (vs static GELU)",
+    "Alignment Inner Product",
+    "State-Bound Violation Rate",
+    "I_fair"
+  ],
+  "output_dir": "experiments/exp_h1_validation/iter_1",
+  "preflight_commands": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage smoke"
+  ],
+  "run_commands": [
+    "/app/outputs/runs/9edad645-9792-4994-a6ed-008961cb2bdc/workspace/experiments/.venv/bin/python experiments/run_experiments.py --stage full"
+  ],
+  "seeds": [
+    11,
+    17,
+    23,
+    29,
+    37
+  ],
+  "sweep_params": {},
+  "test_commands": [
+    "experiments/.venv/bin/python -m pytest experiments/tests/test_h1_preflight.py -q"
+  ],
+  "variant": "benchmark_results",
+  "venv_path": "experiments/.venv"
+}

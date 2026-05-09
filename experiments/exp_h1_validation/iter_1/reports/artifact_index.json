@@ -1,0 +1,285 @@
+{
+  "artifacts": [
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "sha256": "6f15daaeb8c9aabdd62d671f20e941fa5e8f541cf8b3ce3de54c231bd773a9dc",
+      "size_bytes": 18034
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "sha256": "d304b6d2efe9d3e4adb865241f366d1ec07e998fba2b1c0e390aab442e254c63",
+      "size_bytes": 17242
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/figures/iter_1/h1_failure_regime_map.pdf",
+      "sha256": "c08db69a45aa2ea03f9a90ca82c0f00c9e33a9706e2ceb60b06443eb5f3b0760",
+      "size_bytes": 17830
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png",
+      "sha256": "8cdd07147cd9df14ae7462468c737fa77b6a8cd930dcca9f50cde7cc7016db20",
+      "size_bytes": 119311
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png",
+      "sha256": "9b695f13cc64fd2a7b4d21e949b397ea81d935364a109c886834373b05eaa24f",
+      "size_bytes": 37632
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/figures/iter_1/h1_failure_regime_map.png",
+      "sha256": "43a97cf91d6951625162f16bb20b809d9cc975a8c6505c8aa2a7dd79ffc19a75",
+      "size_bytes": 57422
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/tables/iter_1/hm_h1_main_results.csv",
+      "sha256": "69bfd5d3fa067ca7ec59aaef2cb7afd20ff96b56ed909d7ae6493fd54b63992d",
+      "size_bytes": 6895
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/tables/iter_1/hm_h1_ablation.csv",
+      "sha256": "bccf867f223570b626f96af25987ea8995f34c6c23d6f1da807d143ee14df28e",
+      "size_bytes": 1140
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/tables/iter_1/h1_fairness_accounting.csv",
+      "sha256": "aca538bf36ed6eeb3cc6c157a2dbedc73102d2aeb623c957cb5384467ccdec79",
+      "size_bytes": 1626
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/tables/iter_1/h1_theorem_check_matrix.csv",
+      "sha256": "80b3928036a063a6458ce4660dd2dcb2859e16c09a48c8a7fce44ee90c4be586",
+      "size_bytes": 348
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/tables/iter_1/h1_notation_table.csv",
+      "sha256": "55a2d6510e4f71d3d253ac39c5d299c2dc4cf9daa339e4e5b459ca6b2060dc3e",
+      "size_bytes": 373
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/run_experiments.py",
+      "sha256": "1f170cacbd4427d8e5991fa776c6fcb91e5ce300bbe99217931f05a0a681f821",
+      "size_bytes": 34867
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/data/continual_benchmarks.py",
+      "sha256": "c49dcdf6a3565ab5b6d0cc207fc0869bb29774905eead6087f0854a5d20bada5",
+      "size_bytes": 8510
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/method/dynamic_activation_h1.py",
+      "sha256": "7f412d11a2ac225d4993e76e49b02c469b759e4bec20a90af5c894d535f8fc54",
+      "size_bytes": 10362
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/analysis/h1_metrics.py",
+      "sha256": "189b81b2389f8c686fc463f177f3f8e958844ec0894249d43132a4f1ead0bd99",
+      "size_bytes": 3509
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/reporting/build_h1_artifacts.py",
+      "sha256": "1a0d6590a9d6ec7d09b69f5ffc9450a1ee30bb2e9f92f685473fe0dbeb874f58",
+      "size_bytes": 11280
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/symbolic/h1_symbolic_audit.py",
+      "sha256": "2772873d0676f9287d63a888d5e9477742de82ec71f9e1f1994954ef563dd616",
+      "size_bytes": 4589
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/utils/io_utils.py",
+      "sha256": "9dc7c225a8bd1fc2b5903b2557606dd7594ae71136daa19aaeb375913323d681",
+      "size_bytes": 889
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/src/utils/stats_utils.py",
+      "sha256": "f4ece038a9348e595e64cd2f7f3e9d0806d70fbc9dafc6657c913ed18f9f91eb",
+      "size_bytes": 1209
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/data/iter_1/h1_seed_level_results.csv",
+      "sha256": "2c63a136758d441082440f72a89eff8cb2a78419f645ba90ffdd1220ca100458",
+      "size_bytes": 37006
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "paper/data/iter_1/h1_failure_grid.csv",
+      "sha256": "cad9f461a56ade7bcb648b8598d83a8b34212049ec6827b9238c15827479d0cc",
+      "size_bytes": 1402
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+      "sha256": "7a9e56dedc839498bb9e2040b8d91099b5f622dc6ac0a76aef525e1dcfca07f1",
+      "size_bytes": 377
+    },
+    {
+      "exists": true,
+      "kind": "report",
+      "path": "experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+      "sha256": "9f27dc68667bb685c36a1d71ba5d195c99aa21fd6a917b077ce680dbfb5852fe",
+      "size_bytes": 3596
+    },
+    {
+      "exists": true,
+      "kind": "report",
+      "path": "experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+      "sha256": "7921ecab11b939023ebe088f923dc9f6a2fef1c5d8244b24524854d3d1c40fad",
+      "size_bytes": 2131
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/exp_h1_validation/iter_1/artifact_index.json",
+      "sha256": "80a49eb10bd6eea63cb47869b67409922a567f09f879d4dc206f37654347a74e",
+      "size_bytes": 2616
+    },
+    {
+      "exists": true,
+      "kind": "experiment_manifest",
+      "path": "experiments/exp_h1_validation/iter_1/validation_manifest.json",
+      "sha256": "61a91be245481a384240fb80a8209b8b1a07b446f0de357dcf595e4fbc636277",
+      "size_bytes": 987
+    },
+    {
+      "exists": true,
+      "kind": "experiment_manifest",
+      "path": "experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+      "sha256": "2f4557f90ee8362f08a169ce329415e2edb8050335a8f3b99fba768f7e90c76c",
+      "size_bytes": 4214
+    },
+    {
+      "exists": true,
+      "kind": "preflight_report",
+      "path": "experiments/exp_h1_validation/iter_1/preflight_report.json",
+      "sha256": "5db476ab46ba423e171d05872ca0aaa525571b9cff10a4c66088aa5c01a8f984",
+      "size_bytes": 903
+    },
+    {
+      "exists": true,
+      "kind": "results_summary",
+      "path": "experiments/exp_h1_validation/iter_1/results_summary.json",
+      "sha256": "4440aef4d4c89bdece5471ed745cecfca348dbaeff744b9ad8fb2bf771fec301",
+      "size_bytes": 16569
+    },
+    {
+      "exists": true,
+      "kind": "visual_qa",
+      "path": "experiments/exp_h1_validation/iter_1/visual_qa.json",
+      "sha256": "6e0c86af089fd0542d788a533ffb4c29548bc684ad30a51f6a449749add6d885",
+      "size_bytes": 1909
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/exp_h1_validation/iter_1/evidence_registry.json",
+      "sha256": "4b4413c59dfa9147b77d1f4e7620595d7924d8d09f5a4209566479e04f471053",
+      "size_bytes": 6649
+    },
+    {
+      "exists": true,
+      "kind": "report",
+      "path": "experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+      "sha256": "6f5aa33c36903c46f4729815800b2ce7a6d77cff05eebcb14a593765b872953d",
+      "size_bytes": 656
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/exp_h1_validation/iter_1/artifacts/stub_figure.pdf",
+      "sha256": "cc35f77bf9fe64f72b5d1f32e4dd91fb03315bcb64ed4ad5767f1fba44ff8b42",
+      "size_bytes": 8037
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/exp_h1_validation/iter_1/artifacts/stub_table.csv",
+      "sha256": "172895c3095bc761be114c03c475494172ccd8c8fd06bf38103af511ad735488",
+      "size_bytes": 5
+    },
+    {
+      "exists": true,
+      "kind": "report",
+      "path": "paper/appendix/h1_assumption_audit.md",
+      "sha256": "d95ad539167267f89014116d042e297b9181ba48a5290d0243696c7dc36d580b",
+      "size_bytes": 951
+    },
+    {
+      "exists": true,
+      "kind": "report",
+      "path": "paper/appendix/h1_failure_windows.csv",
+      "sha256": "cad9f461a56ade7bcb648b8598d83a8b34212049ec6827b9238c15827479d0cc",
+      "size_bytes": 1402
+    },
+    {
+      "exists": true,
+      "kind": "report",
+      "path": "paper/appendix/h1_negative_results.md",
+      "sha256": "07fb5847d3168f1fd0474b5f8fed1d18c3cb82022bb676bac0e3f5aa763deabc",
+      "size_bytes": 105
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/README.md",
+      "sha256": "96e5c4907746462b5dd5e64f643cbbe415f61a093c2f65188f5f8001b403b1b9",
+      "size_bytes": 1185
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/configs/h1_config.json",
+      "sha256": "a661ff561f6c7fcea493b4828c5b713a8879d4be1fdd65b3bf2f7963a5c62b7f",
+      "size_bytes": 1016
+    },
+    {
+      "exists": true,
+      "kind": "experiment_artifact",
+      "path": "experiments/tests/test_h1_preflight.py",
+      "sha256": "3ae9f84c7383e36e476f88c08ba6e487ccc007e30ef18936ac277ca8ff74508f",
+      "size_bytes": 673
+    }
+  ],
+  "generated_at": "2026-05-08T15:05:13.816504+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "code_paths": [
+    "experiments/run_experiments.py",
+    "experiments/src/data/continual_benchmarks.py",
+    "experiments/src/method/dynamic_activation_h1.py",
+    "experiments/src/analysis/h1_metrics.py",
+    "experiments/src/reporting/build_h1_artifacts.py",
+    "experiments/src/symbolic/h1_symbolic_audit.py",
+    "experiments/src/utils/io_utils.py",
+    "experiments/src/utils/stats_utils.py"
+  ],
+  "config_paths": [
+    "experiments/configs/h1_config.json"
+  ],
+  "entrypoint_path": "experiments/run_experiments.py",
+  "implementation_components": [
+    {
+      "path": "experiments/src/data/continual_benchmarks.py",
+      "purpose": "Implements the validation method under test.",
+      "reused": false,
+      "role": "method"
+    },
+    {
+      "path": "experiments/run_experiments.py",
+      "purpose": "Runs the validation experiment workflow.",
+      "reused": false,
+      "role": "runner"
+    },
+    {
+      "path": "experiments/tests/test_h1_preflight.py",
+      "purpose": "Checks the validation experiment package.",
+      "reused": false,
+      "role": "tests"
+    }
+  ],
+  "package_root": "experiments/src",
+  "python_packages": [
+    "sympy"
+  ],
+  "system_requirements": [],
+  "test_paths": [
+    "experiments/tests/test_h1_preflight.py"
+  ]
+}

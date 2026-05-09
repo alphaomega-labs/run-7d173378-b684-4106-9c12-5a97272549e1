@@ -1,0 +1,39 @@
+{
+  "added_claim_links": [
+    {
+      "claim_id": "hm-claim-1",
+      "evidence_refs": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_main_results.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_ablation.csv"
+      ],
+      "support_status": "mixed"
+    },
+    {
+      "claim_id": "dmm-claim-1",
+      "evidence_refs": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_theorem_check_matrix.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/appendix/h1_assumption_audit.md"
+      ],
+      "support_status": "mixed"
+    }
+  ],
+  "phase": "validation_simulation",
+  "unresolved_gaps": [
+    {
+      "blocking": false,
+      "id": "val-gap-core50",
+      "missing_inputs": [
+        "CORe50 downloadable archive + storage/time budget"
+      ],
+      "next_actions": [
+        "Materialize CORe50 in next iteration and rerun matrix with same seeds/baselines."
+      ],
+      "related_claim_ids": [
+        "hm-claim-1"
+      ],
+      "summary": "CORe50 remained descriptor-only in this iteration due bounded acquisition budget."
+    }
+  ]
+}

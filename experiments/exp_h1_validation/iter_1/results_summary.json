@@ -1,0 +1,366 @@
+{
+  "claim_support": {
+    "dmm-claim-1": {
+      "appendix_artifact": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/appendix/h1_assumption_audit.md",
+      "reason": "Symbolic identities pass locally, but global multi-step guarantees remain outside formal regime.",
+      "status": "mixed"
+    },
+    "hm-claim-1": {
+      "appendix_artifact": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/appendix/h1_negative_results.md",
+      "reason": "CIFAR100 primary comparator interval drives acceptance; confirmatory datasets add robustness and failure windows.",
+      "status": "mixed"
+    }
+  },
+  "confirmatory_analyses": [
+    {
+      "effect_on_headline": "Strengthened on selected seeds but not universally.",
+      "name": "tinyimagenet_robustness",
+      "outcome": "strengthened"
+    },
+    {
+      "effect_on_headline": "Removing gate/projection worsened forgetting or stability in multiple cells.",
+      "name": "mechanism_ablation_gate_projection",
+      "outcome": "strengthened"
+    },
+    {
+      "effect_on_headline": "Counterexamples confirm local-regime limits and block global guarantee claims.",
+      "name": "symbolic_boundary_counterexamples",
+      "outcome": "weakened"
+    },
+    {
+      "effect_on_headline": "Third substrate preserved directionality but did not materially change claim status.",
+      "name": "fallback_dataset_check",
+      "outcome": "unchanged"
+    }
+  ],
+  "datasets": [
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/data/iter_1/h1_seed_level_results.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/dataset_resolution_log.json"
+  ],
+  "evaluation_evidence_registry": [
+    {
+      "artifact_paths": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/data/iter_1/h1_seed_level_results.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_main_results.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf"
+      ],
+      "checksum": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+      "chosen_source": {
+        "checksum": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+        "label": "CIFAR-100 canonical dataset host",
+        "license": "CIFAR dataset terms (research usage)",
+        "source_type": "dataset",
+        "source_url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+        "version": "cifar-100-python.tar.gz"
+      },
+      "description": "Real CIFAR-100 substrate executed across all baselines and seeds with task-agnostic stream.",
+      "id": "ev_split_cifar100",
+      "kind": "dataset",
+      "label": "Split CIFAR-100 (reduced 4x5 stream)",
+      "license": "CIFAR dataset terms (research usage)",
+      "local_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/data/cifar-100-python",
+      "resolution_status": "executed_real",
+      "results_visible": true,
+      "scope": "primary",
+      "source_candidates": [],
+      "supports_claim_ids": [
+        "hm-claim-1",
+        "dmm-claim-1"
+      ],
+      "version_or_commit": "cifar-100-python.tar.gz"
+    },
+    {
+      "artifact_paths": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/data/iter_1/h1_seed_level_results.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_ablation.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf"
+      ],
+      "checksum": "6198c8ae015e2b3e007c7841da39ec069199b9aa3bfa943a462022fe5e43c821",
+      "chosen_source": {
+        "checksum": "6198c8ae015e2b3e007c7841da39ec069199b9aa3bfa943a462022fe5e43c821",
+        "label": "TinyImageNet canonical zip",
+        "license": "ImageNet-derived educational/research terms",
+        "source_type": "dataset",
+        "source_url": "http://cs231n.stanford.edu/tiny-imagenet-200.zip",
+        "version": "tiny-imagenet-200"
+      },
+      "description": "Real TinyImageNet substrate executed for robustness and failure-window analysis.",
+      "id": "ev_split_tinyimagenet",
+      "kind": "dataset",
+      "label": "Split TinyImageNet (reduced 4x5 stream)",
+      "license": "ImageNet-derived educational/research terms",
+      "local_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/data/tiny-imagenet-200",
+      "resolution_status": "executed_real",
+      "results_visible": true,
+      "scope": "confirmatory",
+      "source_candidates": [],
+      "supports_claim_ids": [
+        "hm-claim-1"
+      ],
+      "version_or_commit": "tiny-imagenet-200"
+    },
+    {
+      "artifact_paths": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/dataset_resolution_log.json"
+      ],
+      "checksum": null,
+      "chosen_source": {
+        "checksum": null,
+        "label": "CORe50 official dataset page",
+        "license": "CORe50 dataset terms",
+        "source_type": "dataset",
+        "source_url": "https://vlomonaco.github.io/core50/",
+        "version": "NICv2-391"
+      },
+      "description": "CORe50 target remained descriptor-only in this iteration because full materialization exceeded bounded budget.",
+      "id": "ev_core50_descriptor",
+      "kind": "dataset",
+      "label": "CORe50 NICv2-391 descriptor",
+      "license": "CORe50 dataset terms",
+      "local_path": null,
+      "resolution_status": "descriptor_only",
+      "results_visible": false,
+      "scope": "appendix_only",
+      "source_candidates": [],
+      "supports_claim_ids": [
+        "hm-claim-1"
+      ],
+      "version_or_commit": "NICv2-391"
+    },
+    {
+      "artifact_paths": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/data/iter_1/h1_seed_level_results.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_main_results.csv",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf"
+      ],
+      "checksum": null,
+      "chosen_source": {
+        "checksum": null,
+        "label": "scikit-learn digits fallback",
+        "license": "BSD-3-Clause",
+        "source_type": "dataset",
+        "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+        "version": "sklearn-load_digits"
+      },
+      "description": "Real fallback stream used to preserve third-substrate confirmatory coverage under budget constraints.",
+      "id": "ev_digits_fallback",
+      "kind": "dataset",
+      "label": "Fallback online digits stream",
+      "license": "BSD-3-Clause",
+      "local_path": "builtin",
+      "resolution_status": "executed_real",
+      "results_visible": true,
+      "scope": "stress_test",
+      "source_candidates": [],
+      "supports_claim_ids": [
+        "hm-claim-1"
+      ],
+      "version_or_commit": "sklearn-load_digits"
+    },
+    {
+      "artifact_paths": [
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+        "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_theorem_check_matrix.csv"
+      ],
+      "checksum": null,
+      "chosen_source": null,
+      "description": "Executed H1-S1..H1-S4 checks, theorem audit table, and counterexample sweep tied to SYMPY.md constraints.",
+      "id": "ev_sympy_h1_suite",
+      "kind": "symbolic_suite",
+      "label": "H1 symbolic audit suite",
+      "license": null,
+      "local_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/symbolic_audit.json",
+      "resolution_status": "executed_local",
+      "results_visible": true,
+      "scope": "primary",
+      "source_candidates": [],
+      "supports_claim_ids": [
+        "dmm-claim-1"
+      ],
+      "version_or_commit": null
+    }
+  ],
+  "figure_captions": {
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf": {
+      "evaluation_evidence_ids": [
+        "ev_split_cifar100",
+        "ev_sympy_h1_suite"
+      ],
+      "key_takeaways": "Positive alignment and larger gate deltas correspond to higher Delta_F consistency; sparse/negative bins degrade.",
+      "panel_descriptions": [
+        "Heatmap: sign-consistency of Delta_F over gate/alignment bins."
+      ],
+      "uncertainty": "Each cell should be interpreted with sample-count context from results tables.",
+      "variables": {
+        "cell": "Delta_F sign-consistency rate",
+        "x": "binned g(I_t)-g0",
+        "y": "binned alignment inner product"
+      }
+    },
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf": {
+      "evaluation_evidence_ids": [
+        "ev_split_tinyimagenet",
+        "ev_sympy_h1_suite"
+      ],
+      "key_takeaways": "No-projection and no-gate variants trigger more instability/alignment mismatch indicators.",
+      "panel_descriptions": [
+        "Failure grid across ablation conditions and datasets."
+      ],
+      "uncertainty": "Failure indicators aggregate across seeds; interval estimates appear in appendix tables.",
+      "variables": {
+        "cell": "count of failure indicators",
+        "x": "dataset/regime",
+        "y": "ablation condition"
+      }
+    },
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf": {
+      "evaluation_evidence_ids": [
+        "ev_split_cifar100",
+        "ev_split_tinyimagenet",
+        "ev_digits_fallback"
+      ],
+      "key_takeaways": "Dynamic full method improves forgetting on CIFAR100 median seeds but has mixed gains on TinyImageNet.",
+      "panel_descriptions": [
+        "Panel A: forgetting trajectory by task index for dynamic vs static baselines.",
+        "Panel B: running average accuracy trajectory.",
+        "Panel C: activation-state drift trajectory as stability diagnostic."
+      ],
+      "uncertainty": "Seed aggregation uses five seeds; uncertainty summarized in companion tables as mean\u00b1SD and bootstrap intervals.",
+      "variables": {
+        "x": "stream task index",
+        "y_panel_a": "forgetting F",
+        "y_panel_b": "running average accuracy",
+        "y_panel_c": "activation state drift L2"
+      }
+    }
+  },
+  "figure_preview_paths": [
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.png"
+  ],
+  "figures": [
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf"
+  ],
+  "generated_at_utc": "2026-05-08T15:19:29Z",
+  "manuscript_evidence_briefs": [
+    {
+      "claims_supported": [
+        "hm-claim-1",
+        "dmm-claim-1"
+      ],
+      "evidence_id": "ev_split_cifar100",
+      "label": "Split CIFAR-100 (reduced 4x5 stream)",
+      "what_was_executed": "All baselines and seeds on task-agnostic reduced class-incremental stream with matched replay buffer.",
+      "where_to_explain": [
+        "experimental_protocol",
+        "results",
+        "discussion"
+      ],
+      "why_it_matters": "Primary substrate for testing forgetting reduction and fairness-conditioned acceptance."
+    },
+    {
+      "claims_supported": [
+        "hm-claim-1"
+      ],
+      "evidence_id": "ev_split_tinyimagenet",
+      "label": "Split TinyImageNet (reduced 4x5 stream)",
+      "what_was_executed": "Confirmatory robustness and ablation runs with seed aggregation.",
+      "where_to_explain": [
+        "results",
+        "discussion",
+        "appendix"
+      ],
+      "why_it_matters": "Stress test for class-rich regimes and mechanism failure patterns."
+    },
+    {
+      "claims_supported": [
+        "hm-claim-1"
+      ],
+      "evidence_id": "ev_digits_fallback",
+      "label": "Fallback online digits stream",
+      "what_was_executed": "Third real substrate run under same baseline/seed protocol.",
+      "where_to_explain": [
+        "experimental_protocol",
+        "limitations",
+        "appendix"
+      ],
+      "why_it_matters": "Maintains confirmatory third-substrate coverage when CORe50 is unresolved."
+    },
+    {
+      "claims_supported": [
+        "dmm-claim-1"
+      ],
+      "evidence_id": "ev_sympy_h1_suite",
+      "label": "H1 symbolic audit suite",
+      "what_was_executed": "SymPy checks for H1-S1..H1-S4 plus counterexamples and theorem matrix.",
+      "where_to_explain": [
+        "formal_analysis",
+        "limitations",
+        "appendix"
+      ],
+      "why_it_matters": "Provides formal-regime grounding and explicit non-applicability windows."
+    }
+  ],
+  "stage": "full",
+  "sympy_report": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+  "tables": [
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_main_results.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_ablation.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_fairness_accounting.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_theorem_check_matrix.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_notation_table.csv"
+  ],
+  "variant": "benchmark_results",
+  "visual_qa_records": [
+    {
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "element_id": "pe-fig-main-trajectory",
+      "figure_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+      "notes": "Rendered and previewed successfully.",
+      "preview_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.png",
+      "status": "passed",
+      "unresolved_issues": []
+    },
+    {
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "element_id": "pe-fig-alignment-heatmap",
+      "figure_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+      "notes": "Rendered and previewed successfully.",
+      "preview_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.png",
+      "status": "passed",
+      "unresolved_issues": []
+    },
+    {
+      "checks": [
+        "pdf_exists",
+        "preview_generated",
+        "axis_labels_present",
+        "legend_present",
+        "no_caption_prose_in_plot"
+      ],
+      "element_id": "pe-fig-failure-regime",
+      "figure_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf",
+      "notes": "Rendered and previewed successfully.",
+      "preview_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.png",
+      "status": "passed",
+      "unresolved_issues": []
+    }
+  ],
+  "visual_qa_report_path": "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/visual_qa.json"
+}

@@ -1,0 +1,167 @@
+{
+  "dataset_resolution_plan": [
+    {
+      "alias": "split_cifar100_20x5",
+      "candidate_sources": [
+        {
+          "checksum": null,
+          "label": "CIFAR-100 canonical dataset host",
+          "license": "CIFAR dataset terms (research usage)",
+          "source_type": "dataset",
+          "source_url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+          "version": "cifar-100-python.tar.gz"
+        },
+        {
+          "checksum": null,
+          "label": "Avalanche benchmark generation utilities",
+          "license": "MIT",
+          "source_type": "repo",
+          "source_url": "https://github.com/ContinualAI/avalanche",
+          "version": "pin commit at validation time"
+        }
+      ],
+      "chosen_source": {
+        "checksum": null,
+        "label": "CIFAR-100 canonical dataset host",
+        "license": "CIFAR dataset terms (research usage)",
+        "source_type": "dataset",
+        "source_url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+        "version": "cifar-100-python.tar.gz"
+      },
+      "descriptor": "Class-incremental and task-agnostic stream derived from CIFAR-100 using 20 tasks x 5 classes or equivalent online split for matched-budget CL comparison.",
+      "loader_strategy": "Use torchvision CIFAR100 download plus deterministic split generator in experiments/src/data/continual_benchmarks.py; persist class order and stream seed in manifest.",
+      "local_path": null,
+      "recovery_notes": "Expected size about 170MB unpacked including metadata and cached transforms. Validation must record checksum and license note before full runs. Real substrate required: image dataset stream with no task-ID in core claim evaluation.",
+      "retrieval_status": "candidate_identified"
+    },
+    {
+      "alias": "split_tinyimagenet_20x10",
+      "candidate_sources": [
+        {
+          "checksum": null,
+          "label": "TinyImageNet canonical zip",
+          "license": "ImageNet-derived educational/research terms",
+          "source_type": "dataset",
+          "source_url": "http://cs231n.stanford.edu/tiny-imagenet-200.zip",
+          "version": "tiny-imagenet-200"
+        },
+        {
+          "checksum": null,
+          "label": "Avalanche tiny imagenet benchmark adapters",
+          "license": "MIT",
+          "source_type": "repo",
+          "source_url": "https://github.com/ContinualAI/avalanche",
+          "version": "pin commit at validation time"
+        }
+      ],
+      "chosen_source": {
+        "checksum": null,
+        "label": "TinyImageNet canonical zip",
+        "license": "ImageNet-derived educational/research terms",
+        "source_type": "dataset",
+        "source_url": "http://cs231n.stanford.edu/tiny-imagenet-200.zip",
+        "version": "tiny-imagenet-200"
+      },
+      "descriptor": "TinyImageNet continual stream for higher-class-count stress under class-incremental and online task-agnostic settings.",
+      "loader_strategy": "Download and verify TinyImageNet archive, then build fixed class-incremental stream with deterministic order and replay-compatible transforms.",
+      "local_path": null,
+      "recovery_notes": "Expected size about 1.2GB unpacked with cache. Validation should fallback to mirror only if canonical host fails and provenance is preserved. Real substrate required: high-class-count image stream for robustness and drift stress.",
+      "retrieval_status": "candidate_identified"
+    },
+    {
+      "alias": "core50_nicv2_391",
+      "candidate_sources": [
+        {
+          "checksum": null,
+          "label": "CORe50 official dataset page",
+          "license": "CORe50 dataset terms",
+          "source_type": "dataset",
+          "source_url": "https://vlomonaco.github.io/core50/",
+          "version": "NICv2-391 protocol"
+        },
+        {
+          "checksum": null,
+          "label": "Avalanche CORe50 benchmark wrappers",
+          "license": "MIT",
+          "source_type": "repo",
+          "source_url": "https://github.com/ContinualAI/avalanche",
+          "version": "pin commit at validation time"
+        }
+      ],
+      "chosen_source": {
+        "checksum": null,
+        "label": "CORe50 official dataset page",
+        "license": "CORe50 dataset terms",
+        "source_type": "dataset",
+        "source_url": "https://vlomonaco.github.io/core50/",
+        "version": "NICv2-391 protocol"
+      },
+      "descriptor": "Online class-incremental continual benchmark for non-stationary stream stress and domain-fit evidence beyond fixed task partitions.",
+      "loader_strategy": "Materialize CORe50 and configure NICv2-391 or closest task-agnostic-compatible stream mode; log any protocol substitutions explicitly.",
+      "local_path": null,
+      "recovery_notes": "Expected size about 10GB depending on extraction format. If unavailable within wall-clock budget, validation may downscope to a smaller real online CIL substrate and mark deviation in validation_simulation notes with full provenance.",
+      "retrieval_status": "candidate_identified"
+    }
+  ],
+  "implementation_components": [
+    {
+      "path": "experiments/src/method/dynamic_activation_h1.py",
+      "purpose": "Implements the interference-gated projected activation update and regularization terms for hm-h1.",
+      "reused": false,
+      "role": "method"
+    },
+    {
+      "path": "experiments/src/data/continual_benchmarks.py",
+      "purpose": "Materializes Split CIFAR-100, Split TinyImageNet, and CORe50 stream protocols with task-agnostic configuration options.",
+      "reused": false,
+      "role": "data_or_env_adapter"
+    },
+    {
+      "path": "experiments/run_experiments.py",
+      "purpose": "Stable experiment shell entrypoint handling preflight and full stages, seed sweeps, and manifest logging.",
+      "reused": false,
+      "role": "runner"
+    },
+    {
+      "path": "experiments/src/analysis/h1_metrics.py",
+      "purpose": "Computes forgetting, BWT, robustness, fairness, and alignment diagnostics with uncertainty statistics.",
+      "reused": false,
+      "role": "analysis"
+    },
+    {
+      "path": "experiments/src/reporting/build_h1_artifacts.py",
+      "purpose": "Builds manuscript-ready tables/figures and validation reports aligned to the claim-validation map.",
+      "reused": false,
+      "role": "reporting"
+    },
+    {
+      "path": "experiments/src/symbolic/h1_symbolic_audit.py",
+      "purpose": "Executes H1-S1..H1-S4 checks and boundary counterexample tests for dmm contributions.",
+      "reused": false,
+      "role": "symbolic_audit"
+    },
+    {
+      "path": "experiments/tests/test_h1_preflight.py",
+      "purpose": "Smoke tests imports, dataset adapters, first batch pass, and expected artifact writes.",
+      "reused": false,
+      "role": "tests"
+    },
+    {
+      "path": "experiments/external_patches/avalanche_h1_patch.md",
+      "purpose": "Tracks minimal local patch/wrapper instructions needed when upstream benchmark loaders require compatibility adjustments.",
+      "reused": false,
+      "role": "external_repo_patch"
+    }
+  ],
+  "preflight_expectations": [
+    "run_experiments.py supports --stage preflight and --stage full with deterministic seed handling.",
+    "Preflight confirms imports, config parsing, output directory creation, and manifest logging.",
+    "Preflight executes at least one real forward/backward/update step for each planned dataset adapter.",
+    "Preflight writes a preflight_report and seed-tagged experiment_log.jsonl entry.",
+    "Preflight verifies fairness fields (buffer size, optimizer, schedule, memory accounting) are present in manifests.",
+    "Preflight verifies symbolic audit entrypoints for H1-S1..H1-S4 are callable.",
+    "Preflight writes stub outputs for at least one table and one figure path expected by presentation_plan.",
+    "Preflight fails fast with explicit blocker messages when any required external dataset source is unresolved."
+  ],
+  "variant": "benchmark_design"
+}

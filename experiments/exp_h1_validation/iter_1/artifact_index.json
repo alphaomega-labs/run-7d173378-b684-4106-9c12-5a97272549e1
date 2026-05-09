@@ -1,0 +1,25 @@
+{
+  "artifacts": [
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/experiment_manifest.json",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/dataset_resolution_log.json",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/preflight_report.json",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/results_summary.json",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/visual_qa.json",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/evidence_registry.json",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/h1_symbolic_audit_report.md",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/experiments/exp_h1_validation/iter_1/reports/h1_validation_narrative.md",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_forgetting_trajectory_multi_panel.pdf",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_alignment_vs_deltaF_heatmap.pdf",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/figures/iter_1/h1_failure_regime_map.pdf",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_main_results.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/hm_h1_ablation.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_fairness_accounting.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_theorem_check_matrix.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/tables/iter_1/h1_notation_table.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/data/iter_1/h1_seed_level_results.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/data/iter_1/h1_failure_grid.csv",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/appendix/h1_assumption_audit.md",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/appendix/h1_negative_results.md",
+    "/app/outputs/runs/7d173378-b684-4106-9c12-5a97272549e1/workspace/paper/appendix/h1_failure_windows.csv"
+  ]
+}

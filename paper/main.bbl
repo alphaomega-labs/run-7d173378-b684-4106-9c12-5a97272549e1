@@ -1,0 +1,268 @@
+\begin{thebibliography}{37}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aljundi et~al.(2018)Aljundi, Babiloni, Elhoseiny, Rohrbach, and
+  Tuytelaars]{mas_2018}
+Rahaf Aljundi, Francesca Babiloni, Mohamed Elhoseiny, Marcus Rohrbach, and
+  Tinne Tuytelaars.
+\newblock Memory aware synapses: Learning what (not) to forget.
+\newblock \emph{arXiv preprint arXiv:1711.09601}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1711.09601}.
+
+\bibitem[Aljundi et~al.(2019)Aljundi, Rohrbach, and Tuytelaars]{mir_2019}
+Rahaf Aljundi, Marcus Rohrbach, and Tinne Tuytelaars.
+\newblock Online continual learning with maximally interfered retrieval.
+\newblock \emph{arXiv preprint arXiv:1908.04742}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1908.04742}.
+
+\bibitem[Aljundi et~al.(2022)Aljundi, Lin, Morsy, and Rohrbach]{model_603_2022}
+Rahaf Aljundi, Min Lin, Bishoy H. M.~A. Morsy, and Marcus Rohrbach.
+\newblock A model or 603 exemplars: Towards memory-efficient class-incremental
+  learning.
+\newblock \emph{arXiv preprint arXiv:2205.13218}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2205.13218}.
+
+\bibitem[Ashok et~al.(2019)Ashok, Raja, and Balasubramanian]{ogd_2019}
+Arjun Ashok, S.~Raja, and Vineeth~N Balasubramanian.
+\newblock Orthogonal gradient descent for continual learning.
+\newblock \emph{arXiv preprint arXiv:1910.07104}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1910.07104}.
+
+\bibitem[Ba et~al.(2016)Ba, Kiros, and Hinton]{layernorm_2016}
+Jimmy~Lei Ba, Jamie~Ryan Kiros, and Geoffrey~E. Hinton.
+\newblock Layer normalization.
+\newblock \emph{arXiv preprint arXiv:1607.06450}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1607.06450}.
+
+\bibitem[Borges et~al.(2024)Borges, Campello, Valle, and Neto]{cecr_2024}
+Luan Borges, Vitor Campello, Rafael Valle, and Raimundo Neto.
+\newblock Cecr: Cross-entropy contrastive replay for online class-incremental
+  continual learning.
+\newblock \emph{Technical report}, 2024.
+\newblock URL
+  \url{https://www.sciencedirect.com/science/article/pii/S089360802400087X}.
+
+\bibitem[Buzzega et~al.(2020)Buzzega, Boschini, Porrello, Abati, and
+  Calderara]{der_2020}
+Pietro Buzzega, Matteo Boschini, Angelo Porrello, Davide Abati, and Simone
+  Calderara.
+\newblock Dark experience for general continual learning: a strong, simple
+  baseline.
+\newblock \emph{arXiv preprint arXiv:2004.07211}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2004.07211}.
+
+\bibitem[Cai et~al.(2024)Cai, Zhang, Yuan, and Liu]{delta_2024}
+Yucheng Cai, Mingyuan Zhang, Xiaotong Yuan, and Bing Liu.
+\newblock Delta: Decoupling long-tailed online continual learning.
+\newblock \emph{arXiv preprint arXiv:2404.04476}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.04476}.
+
+\bibitem[Chaudhry et~al.(2018{\natexlab{a}})Chaudhry, Dokania, Ajanthan, and
+  Torr]{rwalk_2018}
+Arslan Chaudhry, Puneet~K. Dokania, Thalaiyasingam Ajanthan, and Philip H.~S.
+  Torr.
+\newblock Riemannian walk for incremental learning: Understanding forgetting
+  and intransigence.
+\newblock \emph{arXiv preprint arXiv:1801.10112}, 2018{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/1801.10112}.
+
+\bibitem[Chaudhry et~al.(2018{\natexlab{b}})Chaudhry, Ranzato, Rohrbach, and
+  Elhoseiny]{agem_2018}
+Arslan Chaudhry, Marc'Aurelio Ranzato, Marcus Rohrbach, and Mohammad Elhoseiny.
+\newblock Efficient lifelong learning with a-gem.
+\newblock \emph{arXiv preprint arXiv:1812.00420}, 2018{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/1812.00420}.
+
+\bibitem[Chaudhry et~al.(2019)Chaudhry, Dokania, Ajanthan, and
+  Torr]{tiny_memory_2019}
+Arslan Chaudhry, Puneet~K. Dokania, Thalaiyasingam Ajanthan, and Philip H.~S.
+  Torr.
+\newblock On tiny episodic memories in continual learning.
+\newblock \emph{arXiv preprint arXiv:1902.10486}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1902.10486}.
+
+\bibitem[Chaudhry et~al.(2021)Chaudhry, Dokania, Ajanthan, and Torr]{emer_2021}
+Arslan Chaudhry, Puneet~K. Dokania, Thalaiyasingam Ajanthan, and Philip H.~S.
+  Torr.
+\newblock A wholistic view of continual learning with deep neural networks.
+\newblock \emph{arXiv preprint arXiv:2009.01797}, 2021.
+\newblock URL \url{https://arxiv.org/abs/2009.01797}.
+
+\bibitem[Cho et~al.(2024)Cho, Kim, and Shin]{core_2024}
+Sungmin Cho, Hyunwoo Kim, and Jinwoo Shin.
+\newblock Core: Mitigating catastrophic forgetting in continual learning
+  through cognitive replay.
+\newblock \emph{arXiv preprint arXiv:2402.01348}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.01348}.
+
+\bibitem[Clevert et~al.(2016)Clevert, Unterthiner, and Hochreiter]{elu_2016}
+Djork-Arne Clevert, Thomas Unterthiner, and Sepp Hochreiter.
+\newblock Fast and accurate deep network learning by exponential linear units
+  (elus).
+\newblock \emph{arXiv preprint arXiv:1511.07289}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1511.07289}.
+
+\bibitem[Dong et~al.(2024)Dong, Jia, Wang, and Wang]{forget_order_2024}
+Yihong Dong, Jinghan Jia, Yiming Wang, and Binghui Wang.
+\newblock Forgetting order of continual learning: Examples that are learned
+  first are forgotten last.
+\newblock \emph{arXiv preprint arXiv:2406.09935}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2406.09935}.
+
+\bibitem[Ha et~al.(2016)Ha, Dai, and Le]{hypernetworks_2016}
+David Ha, Andrew Dai, and Quoc~V. Le.
+\newblock Hypernetworks.
+\newblock \emph{arXiv preprint arXiv:1609.09106}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1609.09106}.
+
+\bibitem[Hayes et~al.(2019)Hayes, Kafle, Shrestha, Paluri, and Kanan]{mer_2019}
+Tyler Hayes, Kushal Kafle, Robik Shrestha, Manohar Paluri, and Christopher
+  Kanan.
+\newblock Meta-experience replay: Continual learning as meta-learning.
+\newblock \emph{arXiv preprint arXiv:1909.04630}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1909.04630}.
+
+\bibitem[Hendrycks \& Gimpel(2016)Hendrycks and Gimpel]{gelu_2016}
+Dan Hendrycks and Kevin Gimpel.
+\newblock Gaussian error linear units (gelus).
+\newblock \emph{arXiv preprint arXiv:1606.08415}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1606.08415}.
+
+\bibitem[Henriques et~al.(2023)Henriques, Sequeira, and
+  Armentano]{jair_eval_2023}
+Joao Henriques, Pedro Sequeira, and Marcelo~G. Armentano.
+\newblock Sparsity is a prerequisite for online continual learning (discussion
+  report).
+\newblock \emph{Technical report}, 2023.
+\newblock URL \url{https://www.jair.org/index.php/jair/article/view/13673}.
+
+\bibitem[Ioffe(2017)]{batchrenorm_2017}
+Sergey Ioffe.
+\newblock Batch renormalization: Towards reducing minibatch dependence in
+  batch-normalized models.
+\newblock \emph{arXiv preprint arXiv:1702.03275}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1702.03275}.
+
+\bibitem[Kirkpatrick et~al.(2017)Kirkpatrick, Pascanu, Rabinowitz, Veness,
+  Desjardins, Rusu, Milan, Quan, Ramalho, and Grabska-Barwinska]{ewc_2017}
+James Kirkpatrick, Razvan Pascanu, Neil Rabinowitz, Joel Veness, Guillaume
+  Desjardins, Andrei~A. Rusu, Kieran Milan, John Quan, Tiago Ramalho, and Agnes
+  Grabska-Barwinska.
+\newblock Overcoming catastrophic forgetting in neural networks.
+\newblock \emph{arXiv preprint arXiv:1612.00796}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1612.00796}.
+
+\bibitem[Klambauer et~al.(2017)Klambauer, Unterthiner, Mayr, and
+  Hochreiter]{selu_2017}
+Gunter Klambauer, Thomas Unterthiner, Andreas Mayr, and Sepp Hochreiter.
+\newblock Self-normalizing neural networks.
+\newblock \emph{arXiv preprint arXiv:1706.02515}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1706.02515}.
+
+\bibitem[Kurenkov et~al.(2023)Kurenkov, Sun, and White]{replay_rl_2023}
+Alexander~V. Kurenkov, Mingfei Sun, and Martha White.
+\newblock Replay-enhanced continual reinforcement learning.
+\newblock \emph{Technical report}, 2023.
+\newblock URL \url{https://openreview.net/forum?id=91hfMEUukm}.
+
+\bibitem[Lange et~al.(2019)Lange, Aljundi, Masana, Parisot, Jia, Leonardis,
+  Slabaugh, and Tuytelaars]{survey_2019_defying}
+Matthias~De Lange, Rahaf Aljundi, Marc Masana, Sarah Parisot, Xu~Jia, Didac
+  Leonardis, Gregory Slabaugh, and Tinne Tuytelaars.
+\newblock A continual learning survey: Defying forgetting in classification
+  tasks.
+\newblock \emph{arXiv preprint arXiv:1909.08383}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1909.08383}.
+
+\bibitem[Lopez-Paz \& Ranzato(2017)Lopez-Paz and Ranzato]{gem_2017}
+David Lopez-Paz and Marc'Aurelio Ranzato.
+\newblock Gradient episodic memory for continual learning.
+\newblock \emph{arXiv preprint arXiv:1706.08840}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1706.08840}.
+
+\bibitem[Mallya \& Lazebnik(2018)Mallya and Lazebnik]{packnet_2018}
+Arun Mallya and Svetlana Lazebnik.
+\newblock Packnet: Adding multiple tasks to a single network by iterative
+  pruning.
+\newblock \emph{arXiv preprint arXiv:1711.05769}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1711.05769}.
+
+\bibitem[Mallya et~al.(2018)Mallya, Davis, and Lazebnik]{piggyback_2018}
+Arun Mallya, Dillon Davis, and Svetlana Lazebnik.
+\newblock Piggyback: Adapting a single network to multiple tasks by learning to
+  mask weights.
+\newblock \emph{arXiv preprint arXiv:1801.06519}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1801.06519}.
+
+\bibitem[McCloskey \& Cohen(1989)McCloskey and
+  Cohen]{foundational_mccloskey_1989}
+Michael McCloskey and Neal~J. Cohen.
+\newblock Catastrophic interference in connectionist networks: The sequential
+  learning problem.
+\newblock \emph{Technical report}, 1989.
+\newblock URL \url{https://psycnet.apa.org/record/1989-22894-001}.
+
+\bibitem[Misra(2019)]{mish_2019}
+Diganta Misra.
+\newblock Mish: A self regularized non-monotonic activation function.
+\newblock \emph{arXiv preprint arXiv:1908.08681}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1908.08681}.
+
+\bibitem[Nair \& Hinton(2010)Nair and Hinton]{relu_2010}
+Vinod Nair and Geoffrey~E. Hinton.
+\newblock Rectified linear units improve restricted boltzmann machines.
+\newblock \emph{Technical report}, 2010.
+\newblock URL \url{https://www.cs.toronto.edu/~hinton/absps/reluICML.pdf}.
+
+\bibitem[Parisi et~al.(2019)Parisi, Kemker, Part, Kanan, and
+  Wermter]{survey_2019}
+German~I. Parisi, Ronald Kemker, Jose~L. Part, Christopher Kanan, and Stefan
+  Wermter.
+\newblock Continual lifelong learning with neural networks: A review.
+\newblock \emph{arXiv preprint arXiv:1802.07569}, 2019.
+\newblock URL \url{https://arxiv.org/abs/1802.07569}.
+
+\bibitem[Rusu et~al.(2016)Rusu, Rabinowitz, Desjardins, Soyer, Kirkpatrick,
+  Kavukcuoglu, Pascanu, and Hadsell]{pnn_2016}
+Andrei~A. Rusu, Neil~C. Rabinowitz, Guillaume Desjardins, Hubert Soyer, James
+  Kirkpatrick, Koray Kavukcuoglu, Razvan Pascanu, and Raia Hadsell.
+\newblock Progressive neural networks.
+\newblock \emph{arXiv preprint arXiv:1606.04671}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1606.04671}.
+
+\bibitem[Serra et~al.(2018)Serra, Suris, Miron, and Karatzoglou]{hat_2018}
+Joan Serra, Didac Suris, Marius Miron, and Alex Karatzoglou.
+\newblock Overcoming catastrophic forgetting with hard attention to the task.
+\newblock \emph{arXiv preprint arXiv:1801.01423}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1801.01423}.
+
+\bibitem[Shim et~al.(2022)Shim, Lee, and Lee]{online_cl_2022}
+Dongsub Shim, Jihwan Lee, and Jaejin Lee.
+\newblock Online class-incremental continual learning with adversarial shapley
+  value.
+\newblock \emph{arXiv preprint arXiv:2109.11679}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2109.11679}.
+
+\bibitem[Shin et~al.(2017)Shin, Lee, Kim, and Kim]{dgr_2017}
+Hanul Shin, Jung~Kwon Lee, Jaehong Kim, and Jiwon Kim.
+\newblock Continual learning with deep generative replay.
+\newblock \emph{arXiv preprint arXiv:1705.08690}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1705.08690}.
+
+\bibitem[van~de Ven \& Tolias(2018)van~de Ven and Tolias]{robust_eval_2018}
+Gido~M. van~de Ven and Andreas~S. Tolias.
+\newblock Towards robust evaluations in continual learning.
+\newblock \emph{arXiv preprint arXiv:1805.09733}, 2018.
+\newblock URL \url{https://arxiv.org/abs/1805.09733}.
+
+\bibitem[Zenke et~al.(2017)Zenke, Poole, and Ganguli]{si_2017}
+Friedemann Zenke, Ben Poole, and Surya Ganguli.
+\newblock Continual learning through synaptic intelligence.
+\newblock \emph{arXiv preprint arXiv:1703.04200}, 2017.
+\newblock URL \url{https://arxiv.org/abs/1703.04200}.
+
+\end{thebibliography}
